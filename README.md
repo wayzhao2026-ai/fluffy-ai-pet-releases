@@ -6,25 +6,25 @@
 
 ## 📦 最新版本下载
 
-请前往本仓库 [**Releases 页面**](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/tag/v1.2.1) 或直接点击下方对应平台链接下载：
+请前往本仓库 [**Releases 页面**](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/tag/v1.3.0) 或直接点击下方对应平台链接下载：
 
 | 平台 | 最新版本 | 安装包 | 适用系统 |
 | :--- | :--- | :--- | :--- |
-| **Windows** | **v1.2.1** | [Fluffy.AI.Pet.Setup.1.2.1.exe](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/download/v1.2.1/Fluffy.AI.Pet.Setup.1.2.1.exe) | Windows 10 / 11 (x64) |
+| **Windows** | **v1.3.0** | [Fluffy.AI.Pet.Setup.1.3.0.exe](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/download/v1.3.0/Fluffy.AI.Pet.Setup.1.3.0.exe) | Windows 10 / 11 (x64) |
 | **macOS (安装包)** | v1.1.1 | [Fluffy.AI.Pet-1.1.1-arm64.dmg](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/download/v1.1.1/Fluffy.AI.Pet-1.1.1-arm64.dmg) | macOS Apple Silicon (M1/M2/M3/M4) |
 | **macOS (绿色包)** | v1.1.1 | [Fluffy.AI.Pet-1.1.1-arm64-mac.zip](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/download/v1.1.1/Fluffy.AI.Pet-1.1.1-arm64-mac.zip) | macOS Apple Silicon (M1/M2/M3/M4) |
 
-> - **Windows v1.2.1 SHA-256**：`9b894b3fe5de38304f818e9c489a60f0bb864d55e2229e2d2725b276f88d4d7f`（约 113 MB）
+> - **Windows v1.3.0 SHA-256**：`2a698d72afbe83bfce324c7089440b5f45e63064f365fd83784ff43749cadc46`（约 113.2 MB）
 > - **macOS 首次打开提示**：由于未配置 Apple Developer 商业签名证书，首次打开若系统提示“无法验证开发者”，请右键点击应用图标选择 **「打开」**，或前往 **「系统设置 → 隐私与安全性」** 点击 **「仍要打开」** 即可。
 
 ---
 
-## 🆕 v1.2.1 近期更新亮点（含 v1.1.2 & v1.2.0）
+## 🆕 v1.3.0 重磅更新亮点（三轮稳定性大修 + 语音识别重构）
 
-- **万能 Agent 中枢**：支持直接连接 Antigravity CLI（`agy acp`）、WorkBuddy / CodeBuddy、DeepSeek Harness（`dsh`）、Claude Code、Codex、Gemini CLI 及自定义 ACP / CLI / HTTP 接口，内置本机扫描、一键安装与一键弹出登录向导（已修复 Windows 下启动登录提示找不到 `'AI'` 的问题）。
-- **连续对话与去重**：默认按会话独立绑定记忆，关闭连续对话时自动开启新会话；修复 `agy acp` 恢复历史上下文时重复输出旧回答的问题。
-- **全局聊天图片显示与灯箱预览**：桌面气泡与 Studio 对话窗同步支持 Markdown 图片、图片链接、本地图片路径（含反引号包裹的路径如 WorkBuddy 搜索图）、`data:image/` 及原生 `image` 消息块，点击图片可全屏放大预览与复制地址。
-- **Windows 11 桌面体验修复**：Electron 升级至 `45.8.2`，彻底消除透明窗口失焦顶部白条与高分屏（125%/150% DPI）拖动漂移。
+- **语音识别（STT）全面升级与自动回退**：修复切换至 DeepSeek（如 `deepseek-coder`）/ DeepSeek Harness 等非 Gemini 模型后因旧版 `gemini-2.5-flash` 下线导致的 `404` 语音失效问题，默认迁移至 `gemini-3.5-flash-lite`（预设同步支持 `gemini-3.8-flash`），支持 Gemini Flash 候选级联重试及「Gemini → OpenAI → 硅基流动 → 自定义接口」跨服务商自动回退。
+- **Windows CLI / Agent 中枢底层深度加固**：重构 `.cmd` 垫片解包（兼容无后缀 `codebuddy` / `dsh` / `agy` 及 `@"%~dp0\node.exe"` 包装脚本）、隔离非 Node 脚本、修复 PowerShell 中文乱码与分片 CLIXML 日志，并解决 `manager.js` / `acpAdapter` / `cliAdapter` / `httpAdapter` 的并发死锁、快速「停止→重发」误杀及并发权限弹窗卡死问题。
+- **桌面浮窗与 Studio 对话流零错乱**：同步构建占位气泡彻底消除双助手气泡；支持 `A → B → A` 切回实时流续接与后台报错恢复；强化 `render-message.js` 嵌套图片链接、表格/引用/多级标题块级 Markdown、特殊本地路径与 `file://` 安全校验。
+- **历史重磅特性（v1.1.2 – v1.2.1）**：内置万能 Agent 中枢、按会话连续对话记忆与 `agy acp` 历史去重、全局图片显示与全屏灯箱预览，以及 Electron `45.8.2` 彻底根治 Win11 顶部白条与高分屏拖动漂移。
 
 ---
 
@@ -45,7 +45,7 @@
 ### 4. 主流大模型支持 + 联网搜索 + 语音输入
 - **多模型接入**：内置 **DeepSeek（含 DeepSeek-V4.1-Flash / V4-Pro）**、**Google Gemini**、**OpenAI**、**Anthropic Claude**、**通义千问 Qwen**、**Moonshot Kimi**、**智谱 GLM**、**OpenRouter**、**硅基流动** 及自定义 OpenAI 兼容接口（国内模型直连，海外接口自动适配系统代理）。
 - **联网搜索**：支持配置博查（Bocha）/ Tavily / Serper 搜索 API，并内置免费搜索兜底；自动识别闲聊与需要联网的实时问题。
-- **语音输入**：输入框左侧点击 `🎤` 即可录音并自动转写为文字（支持 Gemini 多模态 / OpenAI Whisper）。
+- **语音输入**：输入框左侧点击 `🎤` 即可录音并自动转写为文字（支持 Gemini 3.5 / 3.8 多模态、OpenAI Whisper、硅基流动 SenseVoice 等多引擎自动回退）。
 
 ### 5. 万能 Agent 中枢（Universal Agent Hub）
 在桌面或主窗口顶部胶囊即可一键切换对话目标：
