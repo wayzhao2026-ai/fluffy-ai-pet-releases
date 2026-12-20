@@ -15,9 +15,12 @@
 | **macOS (绿色包)** | **v1.3.0** | [Fluffy.AI.Pet-1.3.0-arm64-mac.zip](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/download/v1.3.0/Fluffy.AI.Pet-1.3.0-arm64-mac.zip) | macOS Apple Silicon (M1/M2/M3/M4) |
 
 > - **Windows v1.3.0 SHA-256**：`2a698d72afbe83bfce324c7089440b5f45e63064f365fd83784ff43749cadc46`（约 113.2 MB）
-> - **macOS DMG v1.3.0 SHA-256**：`eeb58c3ff361c39999776bc707f55b7506c18759bdac804f47338c82cd125c02`（约 123 MB）
-> - **macOS ZIP v1.3.0 SHA-256**：`be93754f44c35f9085fbc2e97d166323bd54150be9575b4a4285298183c7eac7`（约 119 MB）
-> - **macOS 首次打开提示**：由于未配置 Apple Developer 商业签名证书，首次打开若系统提示“无法验证开发者”，请右键点击应用图标选择 **「打开」**，或前往 **「系统设置 → 隐私与安全性」** 点击 **「仍要打开」** 即可。
+> - **macOS DMG v1.3.0 SHA-256**：`e3d8ed99bb90822e30b9875c41e8fa8354749297592ddeae7ac3743ec712a272`（约 122 MB）
+> - **macOS ZIP v1.3.0 SHA-256**：`a8289dd6f28f299c3990da8c09c9b2caa71435b1008c9a495b168c577826d2e8`（约 117 MB）
+> - **macOS 首次打开必看**：由于未购买 Apple Developer 商业公证证书，从浏览器下载后系统会附加隔离属性（`com.apple.quarantine`），可能提示“无法验证开发者”或“已损坏”。将 `Fluffy AI Pet.app` 拖入「应用程序」后，在终端执行下面这句即可正常打开：
+>   ```bash
+>   xattr -cr "/Applications/Fluffy AI Pet.app"
+>   ```
 
 ---
 
