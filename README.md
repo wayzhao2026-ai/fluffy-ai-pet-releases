@@ -11,10 +11,12 @@
 | 平台 | 最新版本 | 安装包 | 适用系统 |
 | :--- | :--- | :--- | :--- |
 | **Windows** | **v1.3.0** | [Fluffy.AI.Pet.Setup.1.3.0.exe](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/download/v1.3.0/Fluffy.AI.Pet.Setup.1.3.0.exe) | Windows 10 / 11 (x64) |
-| **macOS (安装包)** | v1.1.1 | [Fluffy.AI.Pet-1.1.1-arm64.dmg](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/download/v1.1.1/Fluffy.AI.Pet-1.1.1-arm64.dmg) | macOS Apple Silicon (M1/M2/M3/M4) |
-| **macOS (绿色包)** | v1.1.1 | [Fluffy.AI.Pet-1.1.1-arm64-mac.zip](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/download/v1.1.1/Fluffy.AI.Pet-1.1.1-arm64-mac.zip) | macOS Apple Silicon (M1/M2/M3/M4) |
+| **macOS (安装包)** | **v1.3.0** | [Fluffy.AI.Pet-1.3.0-arm64.dmg](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/download/v1.3.0/Fluffy.AI.Pet-1.3.0-arm64.dmg) | macOS Apple Silicon (M1/M2/M3/M4) |
+| **macOS (绿色包)** | **v1.3.0** | [Fluffy.AI.Pet-1.3.0-arm64-mac.zip](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/download/v1.3.0/Fluffy.AI.Pet-1.3.0-arm64-mac.zip) | macOS Apple Silicon (M1/M2/M3/M4) |
 
 > - **Windows v1.3.0 SHA-256**：`2a698d72afbe83bfce324c7089440b5f45e63064f365fd83784ff43749cadc46`（约 113.2 MB）
+> - **macOS DMG v1.3.0 SHA-256**：`eeb58c3ff361c39999776bc707f55b7506c18759bdac804f47338c82cd125c02`（约 123 MB）
+> - **macOS ZIP v1.3.0 SHA-256**：`be93754f44c35f9085fbc2e97d166323bd54150be9575b4a4285298183c7eac7`（约 119 MB）
 > - **macOS 首次打开提示**：由于未配置 Apple Developer 商业签名证书，首次打开若系统提示“无法验证开发者”，请右键点击应用图标选择 **「打开」**，或前往 **「系统设置 → 隐私与安全性」** 点击 **「仍要打开」** 即可。
 
 ---
