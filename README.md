@@ -6,13 +6,13 @@
 
 ## 📦 最新版本下载
 
-请前往本仓库 [**Releases 页面**](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/tag/v1.3.0) 或直接点击下方对应平台链接下载：
+请前往本仓库 [**Releases 页面**](https://github.com/goonverse/fluffy-ai-pet-releases/releases/tag/v1.3.0) 或直接点击下方对应平台链接下载：
 
 | 平台 | 最新版本 | 安装包 | 适用系统 |
 | :--- | :--- | :--- | :--- |
-| **Windows** | **v1.3.0** | [Fluffy.AI.Pet.Setup.1.3.0.exe](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/download/v1.3.0/Fluffy.AI.Pet.Setup.1.3.0.exe) | Windows 10 / 11 (x64) |
-| **macOS (安装包)** | **v1.3.0** | [Fluffy.AI.Pet-1.3.0-arm64.dmg](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/download/v1.3.0/Fluffy.AI.Pet-1.3.0-arm64.dmg) | macOS Apple Silicon (M1/M2/M3/M4) |
-| **macOS (绿色包)** | **v1.3.0** | [Fluffy.AI.Pet-1.3.0-arm64-mac.zip](https://github.com/wayzhao2026-ai/fluffy-ai-pet-releases/releases/download/v1.3.0/Fluffy.AI.Pet-1.3.0-arm64-mac.zip) | macOS Apple Silicon (M1/M2/M3/M4) |
+| **Windows** | **v1.3.0** | [Fluffy.AI.Pet.Setup.1.3.0.exe](https://github.com/goonverse/fluffy-ai-pet-releases/releases/download/v1.3.0/Fluffy.AI.Pet.Setup.1.3.0.exe) | Windows 10 / 11 (x64) |
+| **macOS (安装包)** | **v1.3.0** | [Fluffy.AI.Pet-1.3.0-arm64.dmg](https://github.com/goonverse/fluffy-ai-pet-releases/releases/download/v1.3.0/Fluffy.AI.Pet-1.3.0-arm64.dmg) | macOS Apple Silicon (M1/M2/M3/M4) |
+| **macOS (绿色包)** | **v1.3.0** | [Fluffy.AI.Pet-1.3.0-arm64-mac.zip](https://github.com/goonverse/fluffy-ai-pet-releases/releases/download/v1.3.0/Fluffy.AI.Pet-1.3.0-arm64-mac.zip) | macOS Apple Silicon (M1/M2/M3/M4) |
 
 > - **Windows v1.3.0 SHA-256**：`2a698d72afbe83bfce324c7089440b5f45e63064f365fd83784ff43749cadc46`（约 113.2 MB）
 > - **macOS DMG v1.3.0 SHA-256**：`e3d8ed99bb90822e30b9875c41e8fa8354749297592ddeae7ac3743ec712a272`（约 122 MB）
